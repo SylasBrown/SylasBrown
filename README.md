@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Hi I'm Sylas Brown and this is for cs1200
+I'm currently working on Python projects for CS2100 at Northeastern University
+
