@@ -1,0 +1,2 @@
+This is my resume
+I am Sylas Brown and I'm a current Freshman at Northeastern going into my Sophomore year. I participated in the nuin program at Belfast and I am studying Computer Science with a concentration in systems
